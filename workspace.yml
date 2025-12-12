@@ -1,0 +1,14 @@
+opencollection: 1.0.0
+info:
+  name: Demo 1211-Bru only
+  type: workspace
+
+collections:
+  - name: Sample Bruno
+    path: collections/Sample Bruno
+  - name: Sample APIs
+    path: collections/Sample APIs
+
+specs:
+
+docs: ''
